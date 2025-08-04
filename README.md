@@ -1,4 +1,4 @@
-# Stalk-dev
+# Stalker1ST-dev
 ## 👋 About Me
 
 I'm a passionate **Front-End Developer** who enjoys turning ideas into real web apps.  
